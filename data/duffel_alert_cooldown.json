@@ -1,95 +1,5 @@
 {
   "entries": {
-    "duffel|CGH-BSB|economy|round_trip|2027-01-08|2027-01-12": {
-      "last_alert_at": "2026-11-24T05:30:20.289882+00:00",
-      "last_price_brl": 540.24,
-      "last_currency": "EUR"
-    },
-    "duffel|BSB-CGH|economy|round_trip|2027-01-08|2027-01-12": {
-      "last_alert_at": "2026-11-24T05:30:20.289882+00:00",
-      "last_price_brl": 531.78,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-BOG|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T05:30:20.289882+00:00",
-      "last_price_brl": 1955.52,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-MIA|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T05:30:20.289882+00:00",
-      "last_price_brl": 2912.82,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-JFK|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 3250.56,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-ORD|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 3681.78,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-CUN|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 2896.32,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-PTY|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 2267.28,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-SJO|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 2409.0,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-YYZ|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 3467.46,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-YUL|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 3499.02,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-LHR|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 3972.06,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-CDG|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 3962.04,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-MAD|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 3635.04,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-LIS|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 3437.28,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-FCO|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 4065.42,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-AMS|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 4246.98,
-      "last_currency": "EUR"
-    },
-    "duffel|GRU-FRA|economy|round_trip|2027-02-22|2027-03-04": {
-      "last_alert_at": "2026-11-24T16:09:00.062272+00:00",
-      "last_price_brl": 4117.5,
-      "last_currency": "EUR"
-    },
     "duffel|GRU-SCL|business|round_trip|2027-02-23|2027-03-05": {
       "last_alert_at": "2026-11-25T19:11:21.791269+00:00",
       "last_price_brl": 4750.86,
@@ -278,6 +188,11 @@
     "duffel|GRU-SCL|business|round_trip|2027-03-01|2027-03-11": {
       "last_alert_at": "2026-12-01T02:52:00.536205+00:00",
       "last_price_brl": 4790.88,
+      "last_currency": "EUR"
+    },
+    "duffel|GRU-YUL|business|round_trip|2027-03-01|2027-03-11": {
+      "last_alert_at": "2026-12-01T20:01:05.756921+00:00",
+      "last_price_brl": 11737.62,
       "last_currency": "EUR"
     }
   }
