@@ -8895,6 +8895,32 @@
       "provider_note": "duffel"
     }
   },
+  "BSB-CGH-one_way-economy::duffel::2027-02-02_": {
+    "prices": [
+      546.78
+    ],
+    "last_alert_at": null,
+    "last_alert_price": null,
+    "last_quote": {
+      "price_brl": 546.78,
+      "amount": 91.13,
+      "currency": "EUR",
+      "amount_brl_estimated": 546.78,
+      "fx_rate": 6.0,
+      "origin": "BSB",
+      "destination": "CGH",
+      "departure_date": "2027-02-02",
+      "return_date": "2027-02-02",
+      "source": "duffel",
+      "deep_link": null,
+      "detected_at": "2026-12-19T23:14:03.563499+00:00",
+      "actionable_url": false,
+      "cabin": "economy",
+      "cabin_confirmed": true,
+      "trip_type": "round_trip",
+      "provider_note": "duffel"
+    }
+  },
   "CGH-BSB-business::duffel::2026-09-18_2026-09-22": {
     "prices": [
       2794.5
@@ -17791,6 +17817,32 @@
       "provider_note": "duffel"
     }
   },
+  "CGH-BSB-one_way-economy::duffel::2027-02-02_": {
+    "prices": [
+      541.86
+    ],
+    "last_alert_at": null,
+    "last_alert_price": null,
+    "last_quote": {
+      "price_brl": 541.86,
+      "amount": 90.31,
+      "currency": "EUR",
+      "amount_brl_estimated": 541.86,
+      "fx_rate": 6.0,
+      "origin": "CGH",
+      "destination": "BSB",
+      "departure_date": "2027-02-02",
+      "return_date": "2027-02-02",
+      "source": "duffel",
+      "deep_link": null,
+      "detected_at": "2026-12-19T23:13:56.780608+00:00",
+      "actionable_url": false,
+      "cabin": "economy",
+      "cabin_confirmed": true,
+      "trip_type": "round_trip",
+      "provider_note": "duffel"
+    }
+  },
   "CGH-SSA-business::duffel::2026-09-18_2026-09-22": {
     "prices": [
       4259.4
@@ -26680,6 +26732,32 @@
       "source": "duffel",
       "deep_link": null,
       "detected_at": "2026-12-18T14:08:15.341848+00:00",
+      "actionable_url": false,
+      "cabin": "economy",
+      "cabin_confirmed": true,
+      "trip_type": "round_trip",
+      "provider_note": "duffel"
+    }
+  },
+  "CGH-SSA-one_way-economy::duffel::2027-02-02_": {
+    "prices": [
+      820.26
+    ],
+    "last_alert_at": null,
+    "last_alert_price": null,
+    "last_quote": {
+      "price_brl": 820.26,
+      "amount": 136.71,
+      "currency": "EUR",
+      "amount_brl_estimated": 820.26,
+      "fx_rate": 6.0,
+      "origin": "CGH",
+      "destination": "SSA",
+      "departure_date": "2027-02-02",
+      "return_date": "2027-02-02",
+      "source": "duffel",
+      "deep_link": null,
+      "detected_at": "2026-12-19T23:13:47.719544+00:00",
       "actionable_url": false,
       "cabin": "economy",
       "cabin_confirmed": true,
@@ -56144,6 +56222,32 @@
       "source": "duffel",
       "deep_link": null,
       "detected_at": "2026-12-18T14:08:38.153421+00:00",
+      "actionable_url": false,
+      "cabin": "economy",
+      "cabin_confirmed": true,
+      "trip_type": "round_trip",
+      "provider_note": "duffel"
+    }
+  },
+  "GRU-BOG-one_way-economy::duffel::2027-03-19_": {
+    "prices": [
+      1979.82
+    ],
+    "last_alert_at": null,
+    "last_alert_price": null,
+    "last_quote": {
+      "price_brl": 1979.82,
+      "amount": 329.97,
+      "currency": "EUR",
+      "amount_brl_estimated": 1979.82,
+      "fx_rate": 6.0,
+      "origin": "GRU",
+      "destination": "BOG",
+      "departure_date": "2027-03-19",
+      "return_date": "2027-03-19",
+      "source": "duffel",
+      "deep_link": null,
+      "detected_at": "2026-12-19T23:14:09.316103+00:00",
       "actionable_url": false,
       "cabin": "economy",
       "cabin_confirmed": true,
@@ -129475,6 +129579,32 @@
       "provider_note": "duffel"
     }
   },
+  "GRU-HKG-economy::duffel::2027-03-19_2027-03-29": {
+    "prices": [
+      7509.66
+    ],
+    "last_alert_at": null,
+    "last_alert_price": null,
+    "last_quote": {
+      "price_brl": 7509.66,
+      "amount": 1251.61,
+      "currency": "EUR",
+      "amount_brl_estimated": 7509.66,
+      "fx_rate": 6.0,
+      "origin": "GRU",
+      "destination": "HKG",
+      "departure_date": "2027-03-19",
+      "return_date": "2027-03-29",
+      "source": "duffel",
+      "deep_link": null,
+      "detected_at": "2026-12-19T23:13:44.151051+00:00",
+      "actionable_url": false,
+      "cabin": "economy",
+      "cabin_confirmed": true,
+      "trip_type": "round_trip",
+      "provider_note": "duffel"
+    }
+  },
   "GRU-HKG-one_way-business::duffel::2026-09-06_": {
     "prices": [
       50488.8
@@ -143990,6 +144120,32 @@
       "source": "duffel",
       "deep_link": null,
       "detected_at": "2026-12-18T14:08:08.603183+00:00",
+      "actionable_url": false,
+      "cabin": "economy",
+      "cabin_confirmed": true,
+      "trip_type": "round_trip",
+      "provider_note": "duffel"
+    }
+  },
+  "GRU-HND-economy::duffel::2027-03-19_2027-03-29": {
+    "prices": [
+      7335.84
+    ],
+    "last_alert_at": null,
+    "last_alert_price": null,
+    "last_quote": {
+      "price_brl": 7335.84,
+      "amount": 1222.64,
+      "currency": "EUR",
+      "amount_brl_estimated": 7335.84,
+      "fx_rate": 6.0,
+      "origin": "GRU",
+      "destination": "HND",
+      "departure_date": "2027-03-19",
+      "return_date": "2027-03-29",
+      "source": "duffel",
+      "deep_link": null,
+      "detected_at": "2026-12-19T23:13:37.813281+00:00",
       "actionable_url": false,
       "cabin": "economy",
       "cabin_confirmed": true,
@@ -225744,7 +225900,6 @@
   },
   "GRU-MIA-one_way-business::duffel": {
     "prices": [
-      7499.1,
       7499.04,
       7519.2,
       7529.34,
@@ -225793,6 +225948,7 @@
       7690.92,
       7690.92,
       7690.92,
+      7690.92,
       7690.92
     ],
     "last_alert_at": "2026-05-30T05:10:40.923770+00:00",
@@ -225809,7 +225965,7 @@
       "return_date": null,
       "source": "duffel",
       "deep_link": null,
-      "detected_at": "2026-12-19T20:24:20.790361+00:00",
+      "detected_at": "2026-12-19T23:14:14.806247+00:00",
       "actionable_url": false,
       "cabin": "business",
       "cabin_confirmed": true,
@@ -233271,6 +233427,32 @@
       "provider_note": "duffel"
     }
   },
+  "GRU-MIA-one_way-economy::duffel::2027-03-19_": {
+    "prices": [
+      2852.1
+    ],
+    "last_alert_at": null,
+    "last_alert_price": null,
+    "last_quote": {
+      "price_brl": 2852.1,
+      "amount": 475.35,
+      "currency": "EUR",
+      "amount_brl_estimated": 2852.1,
+      "fx_rate": 6.0,
+      "origin": "GRU",
+      "destination": "MIA",
+      "departure_date": "2027-03-19",
+      "return_date": "2027-03-19",
+      "source": "duffel",
+      "deep_link": null,
+      "detected_at": "2026-12-19T23:14:13.633229+00:00",
+      "actionable_url": false,
+      "cabin": "economy",
+      "cabin_confirmed": true,
+      "trip_type": "round_trip",
+      "provider_note": "duffel"
+    }
+  },
   "GRU-NRT-business::duffel::2026-09-06_2026-09-16": {
     "prices": [
       34670.28
@@ -240462,6 +240644,32 @@
       "source": "duffel",
       "deep_link": null,
       "detected_at": "2026-12-18T14:08:05.385862+00:00",
+      "actionable_url": false,
+      "cabin": "economy",
+      "cabin_confirmed": true,
+      "trip_type": "round_trip",
+      "provider_note": "duffel"
+    }
+  },
+  "GRU-NRT-economy::duffel::2027-03-19_2027-03-29": {
+    "prices": [
+      7343.7
+    ],
+    "last_alert_at": null,
+    "last_alert_price": null,
+    "last_quote": {
+      "price_brl": 7343.7,
+      "amount": 1223.95,
+      "currency": "EUR",
+      "amount_brl_estimated": 7343.7,
+      "fx_rate": 6.0,
+      "origin": "GRU",
+      "destination": "NRT",
+      "departure_date": "2027-03-19",
+      "return_date": "2027-03-29",
+      "source": "duffel",
+      "deep_link": null,
+      "detected_at": "2026-12-19T23:13:33.827714+00:00",
       "actionable_url": false,
       "cabin": "economy",
       "cabin_confirmed": true,
@@ -269592,6 +269800,32 @@
       "provider_note": "duffel"
     }
   },
+  "GRU-PEK-economy::duffel::2027-03-19_2027-03-29": {
+    "prices": [
+      7797.84
+    ],
+    "last_alert_at": null,
+    "last_alert_price": null,
+    "last_quote": {
+      "price_brl": 7797.84,
+      "amount": 1299.64,
+      "currency": "EUR",
+      "amount_brl_estimated": 7797.84,
+      "fx_rate": 6.0,
+      "origin": "GRU",
+      "destination": "PEK",
+      "departure_date": "2027-03-19",
+      "return_date": "2027-03-29",
+      "source": "duffel",
+      "deep_link": null,
+      "detected_at": "2026-12-19T23:13:43.110850+00:00",
+      "actionable_url": false,
+      "cabin": "economy",
+      "cabin_confirmed": true,
+      "trip_type": "round_trip",
+      "provider_note": "duffel"
+    }
+  },
   "GRU-PEK-one_way-business::duffel::2026-09-06_": {
     "prices": [
       52308.6
@@ -298680,6 +298914,32 @@
       "source": "duffel",
       "deep_link": null,
       "detected_at": "2026-12-18T14:08:10.721178+00:00",
+      "actionable_url": false,
+      "cabin": "economy",
+      "cabin_confirmed": true,
+      "trip_type": "round_trip",
+      "provider_note": "duffel"
+    }
+  },
+  "GRU-PVG-economy::duffel::2027-03-19_2027-03-29": {
+    "prices": [
+      7799.88
+    ],
+    "last_alert_at": null,
+    "last_alert_price": null,
+    "last_quote": {
+      "price_brl": 7799.88,
+      "amount": 1299.98,
+      "currency": "EUR",
+      "amount_brl_estimated": 7799.88,
+      "fx_rate": 6.0,
+      "origin": "GRU",
+      "destination": "PVG",
+      "departure_date": "2027-03-19",
+      "return_date": "2027-03-29",
+      "source": "duffel",
+      "deep_link": null,
+      "detected_at": "2026-12-19T23:13:40.597737+00:00",
       "actionable_url": false,
       "cabin": "economy",
       "cabin_confirmed": true,
@@ -365665,6 +365925,32 @@
       "source": "duffel",
       "deep_link": null,
       "detected_at": "2026-12-18T14:08:18.607040+00:00",
+      "actionable_url": false,
+      "cabin": "economy",
+      "cabin_confirmed": true,
+      "trip_type": "round_trip",
+      "provider_note": "duffel"
+    }
+  },
+  "SSA-CGH-one_way-economy::duffel::2027-02-02_": {
+    "prices": [
+      830.22
+    ],
+    "last_alert_at": null,
+    "last_alert_price": null,
+    "last_quote": {
+      "price_brl": 830.22,
+      "amount": 138.37,
+      "currency": "EUR",
+      "amount_brl_estimated": 830.22,
+      "fx_rate": 6.0,
+      "origin": "SSA",
+      "destination": "CGH",
+      "departure_date": "2027-02-02",
+      "return_date": "2027-02-02",
+      "source": "duffel",
+      "deep_link": null,
+      "detected_at": "2026-12-19T23:13:50.939772+00:00",
       "actionable_url": false,
       "cabin": "economy",
       "cabin_confirmed": true,
